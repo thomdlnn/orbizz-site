@@ -1,5 +1,8 @@
 # Orbizz – site public
 
-Règles de confidentialité de l'application Orbizz (TDY Studio) : https://thomdlnn.github.io/orbizz-site/privacy/
+Pages publiques de l'application Orbizz (TDY Studio). Les sources sont dans le dépôt Orbizz : modifier là-bas, puis recopier ici.
 
-Source : `docs/store/privacy-policy.html` du dépôt Orbizz.
+| Page | Source (dépôt Orbizz) |
+|---|---|
+| [Règles de confidentialité](https://thomdlnn.github.io/orbizz-site/privacy/) | `docs/store/privacy-policy.html` |
+| [Assistance](https://thomdlnn.github.io/orbizz-site/support/) | `docs/store/support.html` |
